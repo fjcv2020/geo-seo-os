@@ -1,0 +1,23 @@
+[project]
+name = "geo-seo-os"
+version = "1.0.0"
+description = "Generic GEO/SEO Operating System template"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+geo-seo-os = "geo_seo_os.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

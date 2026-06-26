@@ -1,0 +1,8 @@
+# Google API connector dependencies (optional)
+# Install only if using Search Console / GA4 connectors:
+#   pip install -r requirements-google-apis.txt
+
+google-auth>=2.0
+google-auth-oauthlib>=1.0
+google-api-python-client>=2.100
+google-analytics-data>=0.18

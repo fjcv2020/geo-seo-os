@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+
+# Testing
+.pytest_cache/
+
+# Environment / secrets
+.env
+*.pem
+*.key
+*.p12
+config/google/oauth_token.json
+config/google/*.json
+
+# Project config (keep .example only, user creates their own)
+project.config
+
+# Data (local generated)
+data/warehouse/*.duckdb
+data/app_state/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

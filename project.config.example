@@ -1,0 +1,25 @@
+# =============================================================================
+# PROJECT CONFIGURATION
+# =============================================================================
+# Edit this file to configure the OS for your brand/project.
+# All values are read by src/geo_seo_os/project_meta.py at runtime.
+# No code changes needed to switch brands, markets, or verticals.
+
+# Your brand / company name
+brand: Your Brand
+
+# Your primary domain (without https://, without www.)
+brand_domain: example.com
+
+# Target market code (ISO 3166-1 alpha-2)
+market: US
+
+# Language code (ISO 639-1) and human-readable label
+language_code: en
+language_label: English
+
+# Your industry / vertical (used in GEO prompts and strategy docs)
+vertical: your industry
+
+# Geographic scale: global, regional, national, or local
+geo_scale: global
